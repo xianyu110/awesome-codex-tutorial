@@ -8,6 +8,7 @@
 |---|---|
 | GPT 使用 | [chatgpt-plus.top/list/#/home](https://chatgpt-plus.top/list/#/home) |
 | Gemini 使用 | [gemini-ultra.top/list/#/home](https://gemini-ultra.top/list/#/home) |
+| 模型 API（GPT-6.3 / Claude 等） | [TryAllAPI](https://tryallapi.com) · [278 个模型实测汇总](https://xianyu110.github.io/tryallapi-hub/) |
 | 在线首页 | [index.html](index.html) |
 | 国内官网 | [momoai.asia/login](https://momoai.asia/login) |
 | 备用网址 1 | [codex.trygpt.asia/login](https://codex.trygpt.asia/login) |
